@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2/albertodd12/pump6h-dec14-01/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2)
 [![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2/albertodd12/pump6h-dec14-01/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2)
 
-Paper-trading bot for the pump.fun 6h replay: crowd-confirmed dip entries, pyramided adds, staged harvests into a cash reserve, trailing exits and guardrail probes.
+Paper-trading bot for the pump.fun 6h replay: dip-pyramid entries, staged harvests into a cash reserve, a drawdown brake, and guardrail probes.
 
 ## Run it
 
